@@ -16,3 +16,13 @@ Lecture slides and contest solutions from a week-long course on AI analytics.
 - **[Task B — Experiments](./solutions/task-b-experiments/)**: margin effects, confidence intervals, complaint guardrails and sample sizes for four reminder experiments
 - **[Task C — Honest recommendations](./solutions/task-c-honest-recommendations/)**: ranking metrics, leak checks, an LLM feature-search agent and a paired bootstrap on Yambda-50M
 - **[Task D — Context for an AI analyst agent](./solutions/task-d-analyst-agent-context/)**: the agent's working context and its diagnosis of five order-drop signals
+
+## Contest results
+
+| Task | Score |
+|---|---:|
+| A — Methodological context | 98.8 / 100 |
+| B — Experiments | 100 / 100 |
+| C — Honest recommendations | 97.9 / 100 |
+| D — Context for an AI analyst agent | 100 / 100 |
+| **Total** | **496.7 / 500** |
