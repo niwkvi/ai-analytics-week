@@ -4,15 +4,15 @@ Lecture slides, recordings and contest solutions from AI Analytics Week, a week-
 
 ## Lectures
 
-- **01 — Introduction to AI analytics**, Nikita Chuykin: [slides](./lectures/01-introduction-to-ai-analytics.pdf) · [recording](https://www.youtube.com/live/40m-D_oYEis)
+- **01 — Introduction to AI analytics**: [slides](./lectures/01-introduction-to-ai-analytics.pdf) · [recording](https://www.youtube.com/live/40m-D_oYEis)
   The changing role of analytics, what context to give an AI agent, a map of seven analytical methods, solving a case with AI.
-- **02 — From data platform to LLM context: structuring context for analytical tasks**, Olga Titova: [slides](./lectures/02-from-data-platform-to-llm-context.pdf) · [recording](https://www.youtube.com/live/Cc4VO1pTJ_4)
+- **02 — From data platform to LLM context: structuring context for analytical tasks**: [slides](./lectures/02-from-data-platform-to-llm-context.pdf) · [recording](https://www.youtube.com/live/Cc4VO1pTJ_4)
   DWH and the data platform as context, how an LLM agent perceives context, working with external data, self-checks.
-- **03 — Experiments and LLMs**, Vyacheslav Fadeev: [slides](./lectures/03-experiments-and-llms.html) · [recording](https://www.youtube.com/live/xFEzZ4PDNao) · seminar [slides](./lectures/03-experiments-and-llms-seminar.html) · [recording](https://www.youtube.com/live/ERCWN-jKmhE)
+- **03 — Experiments and LLMs**: [slides](./lectures/03-experiments-and-llms.html) · [recording](https://www.youtube.com/live/xFEzZ4PDNao) · seminar [slides](./lectures/03-experiments-and-llms-seminar.html) · [recording](https://www.youtube.com/live/ERCWN-jKmhE)
   Planning an A/B test, sample size, typical analysis mistakes, generating a design doc and calculation code with an LLM.
-- **04 — Modeling and ML**, Vladimir Bartenev: [notebook, tools and data](./lectures/04-modeling-and-ml/) · [recording](https://www.youtube.com/live/2GzuntpnQOc)
+- **04 — Modeling and ML**: [notebook, tools and data](./lectures/04-modeling-and-ml/) · [recording](https://www.youtube.com/live/2GzuntpnQOc)
   Building and improving ML pipelines with an LLM; see `RUN.txt` to launch the notebook.
-- **05 — Agentic systems**, Alena Zaytseva: [slides](./lectures/05-agentic-systems.pdf) · [recording](https://www.youtube.com/live/etcQ4WnvlNY) · seminar [notebook](./lectures/05-agentic-systems-seminar.ipynb) · [recording](https://www.youtube.com/live/kPRtRdQxfv4)
+- **05 — Agentic systems**: [slides](./lectures/05-agentic-systems.pdf) · [recording](https://www.youtube.com/live/etcQ4WnvlNY) · seminar [notebook](./lectures/05-agentic-systems-seminar.ipynb) · [recording](https://www.youtube.com/live/kPRtRdQxfv4)
   Agent architecture, the agent loop and runtime, multi-agent systems, evals and a knowledge layer, getting an agent ready for production.
 
 ## Solutions
