@@ -1,0 +1,171 @@
+{
+ "n_users": 2000,
+ "llm_mode": "app",
+ "leaky": [
+  "item_pop_total",
+  "user_item_recency_days"
+ ],
+ "safe_base": [
+  "user_listens_30d",
+  "item_listens_7d",
+  "user_item_plays",
+  "user_artist_share"
+ ],
+ "leak_report": {
+  "ndcg": {
+   "честные признаки": 0.3962,
+   "с утечкой, таблица задним числом": 0.7335,
+   "с утечкой, в момент прогноза": 0.276
+  },
+  "auc": {
+   "честные признаки": 0.8802,
+   "с утечкой, таблица задним числом": 0.9801,
+   "с утечкой, в момент прогноза": 0.7415
+  },
+  "ndcg_organic": {
+   "честные признаки": 0.4695,
+   "с утечкой, таблица задним числом": 0.7088,
+   "с утечкой, в момент прогноза": NaN
+  },
+  "ndcg_reco": {
+   "честные признаки": 0.0906,
+   "с утечкой, таблица задним числом": 0.6471,
+   "с утечкой, в момент прогноза": NaN
+  }
+ },
+ "journal": [
+  {
+   "trial": 1,
+   "raw": "[\n {\"name\": \"ui_lp_days_since\", \"kind\": \"aggregate\", \"entity\": \"user_item\", \"event\": \"listen_plus\", \"window_days\": null, \"agg\": \"days_since_last\"},\n {\"name\": \"ui_lp_1d\", \"kind\": \"aggregate\", \"entity\": \"user_item\", \"event\": \"listen_plus\", \"window_days\": 1, \"agg\": \"count\"},\n {\"name\": \"ui_skip_share_30d\", \"kind\": \"aggregate\", \"entity\": \"user_item\", \"event\": \"skip\", \"window_days\": 30, \"agg\": \"share\", \"prior_weight\": 5},\n {\"name\": \"ua_lp_7d\", \"kind\": \"aggregate\", \"entity\": \"user_artist\", \"event\": \"listen_plus\", \"window_days\": 7, \"agg\": \"count\"},\n {\"name\": \"item_lp_share_7d\", \"kind\": \"aggregate\", \"entity\": \"item\", \"event\": \"listen_plus\", \"window_days\": 7, \"agg\": \"share\", \"prior_weight\": 50}\n]",
+   "status": "accepted",
+   "added": [
+    "ui_lp_days_since",
+    "ui_lp_1d",
+    "ui_skip_share_30d",
+    "ua_lp_7d",
+    "item_lp_share_7d"
+   ],
+   "rejected": {},
+   "ndcg": 0.40928006227162433,
+   "delta": 0.013091495642817474,
+   "best": 0.40928006227162433
+  },
+  {
+   "trial": 2,
+   "raw": "[\n {\n  \"name\": \"ui_like_cnt\",\n  \"kind\": \"aggregate\",\n  \"entity\": \"user_item\",\n  \"event\": \"like\",\n  \"window_days\": null,\n  \"agg\": \"count\"\n },\n {\n  \"name\": \"ua_dislike_cnt\",\n  \"kind\": \"aggregate\",\n  \"entity\": \"user_artist\",\n  \"event\": \"dislike\",\n  \"window_days\": null,\n  \"agg\": \"count\"\n },\n {\n  \"name\": \"ua_skip_share_30d\",\n  \"kind\": \"aggregate\",\n  \"entity\": \"user_artist\",\n  \"event\": \"skip\",\n  \"window_days\": 30,\n  \"agg\": \"share\",\n  \"prior_weight\": 20\n },\n {\n  \"name\": \"ui_mean_ratio_30d\",\n  \"kind\": \"aggregate\",\n  \"entity\": \"user_item\",\n  \"event\": \"listen\",\n  \"window_days\": 30,\n  \"agg\": \"mean_played_ratio\"\n },\n {\n  \"name\": \"personal_rel\",\n  \"kind\": \"combine\",\n  \"formula\": \"log1p(src_personal) - log1p(user_listens_30d)\"\n }\n]",
+   "status": "accepted",
+   "added": [
+    "ui_like_cnt",
+    "ua_dislike_cnt",
+    "ua_skip_share_30d",
+    "ui_mean_ratio_30d",
+    "personal_rel"
+   ],
+   "rejected": {},
+   "ndcg": 0.42937642152111777,
+   "delta": 0.020096359249493434,
+   "best": 0.42937642152111777
+  },
+  {
+   "trial": 3,
+   "raw": "[\n {\n  \"name\": \"item_lp_1d\",\n  \"kind\": \"aggregate\",\n  \"entity\": \"item\",\n  \"event\": \"listen_plus\",\n  \"window_days\": 1,\n  \"agg\": \"count\"\n },\n {\n  \"name\": \"artist_lp_1d\",\n  \"kind\": \"aggregate\",\n  \"entity\": \"artist\",\n  \"event\": \"listen_plus\",\n  \"window_days\": 1,\n  \"agg\": \"count\"\n },\n {\n  \"name\": \"ua_lp_days_since\",\n  \"kind\": \"aggregate\",\n  \"entity\": \"user_artist\",\n  \"event\": \"listen_plus\",\n  \"window_days\": null,\n  \"agg\": \"days_since_last\"\n },\n {\n  \"name\": \"user_skip_share_7d\",\n  \"kind\": \"aggregate\",\n  \"entity\": \"user\",\n  \"event\": \"skip\",\n  \"window_days\": 7,\n  \"agg\": \"share\",\n  \"prior_weight\": 10\n },\n {\n  \"name\": \"ui_lp_30d\",\n  \"kind\": \"aggregate\",\n  \"entity\": \"user_item\",\n  \"event\": \"listen_plus\",\n  \"window_days\": 30,\n  \"agg\": \"count\"\n }\n]",
+   "status": "accepted",
+   "added": [
+    "item_lp_1d",
+    "artist_lp_1d",
+    "ua_lp_days_since",
+    "user_skip_share_7d",
+    "ui_lp_30d"
+   ],
+   "rejected": {},
+   "ndcg": 0.434097802177024,
+   "delta": 0.0047213806559062155,
+   "best": 0.434097802177024
+  },
+  {
+   "trial": 4,
+   "raw": "[\n {\n  \"name\": \"item_trend_1d_7d\",\n  \"kind\": \"combine\",\n  \"formula\": \"log1p(item_lp_1d) - log1p(item_listens_7d)\"\n },\n {\n  \"name\": \"ua_focus_7d\",\n  \"kind\": \"combine\",\n  \"formula\": \"log1p(ua_lp_7d) - log1p(user_listens_30d)\"\n },\n {\n  \"name\": \"ui_recent_intensity\",\n  \"kind\": \"combine\",\n  \"formula\": \"ui_lp_30d / (1 + ui_lp_days_since)\"\n },\n {\n  \"name\": \"ua_like_cnt\",\n  \"kind\": \"aggregate\",\n  \"entity\": \"user_artist\",\n  \"event\": \"like\",\n  \"window_days\": null,\n  \"agg\": \"count\"\n },\n {\n  \"name\": \"ui_dislike_cnt\",\n  \"kind\": \"aggregate\",\n  \"entity\": \"user_item\",\n  \"event\": \"dislike\",\n  \"window_days\": null,\n  \"agg\": \"count\"\n }\n]",
+   "status": "no_gain",
+   "added": [
+    "item_trend_1d_7d",
+    "ua_focus_7d",
+    "ui_recent_intensity",
+    "ua_like_cnt",
+    "ui_dislike_cnt"
+   ],
+   "rejected": {},
+   "ndcg": 0.4316757622860726,
+   "delta": -0.0024220398909514107,
+   "best": 0.434097802177024
+  },
+  {
+   "trial": 5,
+   "raw": "[\n {\n  \"name\": \"item_skip_share_7d\",\n  \"kind\": \"aggregate\",\n  \"entity\": \"item\",\n  \"event\": \"skip\",\n  \"window_days\": 7,\n  \"agg\": \"share\",\n  \"prior_weight\": 50\n },\n {\n  \"name\": \"artist_lp_share_30d\",\n  \"kind\": \"aggregate\",\n  \"entity\": \"artist\",\n  \"event\": \"listen_plus\",\n  \"window_days\": 30,\n  \"agg\": \"share\",\n  \"prior_weight\": 100\n },\n {\n  \"name\": \"ui_skip_days_since\",\n  \"kind\": \"aggregate\",\n  \"entity\": \"user_item\",\n  \"event\": \"skip\",\n  \"window_days\": null,\n  \"agg\": \"days_since_last\"\n },\n {\n  \"name\": \"ua_mean_ratio_30d\",\n  \"kind\": \"aggregate\",\n  \"entity\": \"user_artist\",\n  \"event\": \"listen\",\n  \"window_days\": 30,\n  \"agg\": \"mean_played_ratio\"\n }\n]",
+   "status": "no_gain",
+   "added": [
+    "item_skip_share_7d",
+    "artist_lp_share_30d",
+    "ui_skip_days_since",
+    "ua_mean_ratio_30d"
+   ],
+   "rejected": {},
+   "ndcg": 0.4348932511636964,
+   "delta": 0.0007954489866724423,
+   "best": 0.434097802177024
+  }
+ ],
+ "selected": [
+  "src_personal",
+  "src_pop",
+  "user_listens_30d",
+  "item_listens_7d",
+  "user_item_plays",
+  "user_artist_share",
+  "ui_lp_days_since",
+  "ui_lp_1d",
+  "ui_skip_share_30d",
+  "ua_lp_7d",
+  "item_lp_share_7d",
+  "ui_like_cnt",
+  "ua_dislike_cnt",
+  "ua_skip_share_30d",
+  "ui_mean_ratio_30d",
+  "personal_rel",
+  "item_lp_1d",
+  "artist_lp_1d",
+  "ua_lp_days_since",
+  "user_skip_share_7d",
+  "ui_lp_30d"
+ ],
+ "final": {
+  "NDCG@10": {
+   "baseline": 0.3929,
+   "выбранный набор": 0.4308
+  },
+  "ROC AUC": {
+   "baseline": 0.8868,
+   "выбранный набор": 0.904
+  },
+  "NDCG@10, органика": {
+   "baseline": 0.4713,
+   "выбранный набор": 0.5113
+  },
+  "NDCG@10, рекомендации": {
+   "baseline": 0.0713,
+   "выбранный набор": 0.0929
+  }
+ },
+ "ci": {
+  "delta": 0.03789820329844981,
+  "ci_low": 0.02122272485398722,
+  "ci_high": 0.05404870024077121,
+  "users": 623
+ },
+ "test_opened": 1,
+ "answers": [
+  "\nТри нижних скорера - это ранг src_personal внутри пользователя плюс константа, одинаковая для всех кандидатов\nодного пользователя (0, log1p(активность), uid % 7). Порядок треков внутри каждого пользователя от этого не меняется,\nа NDCG@10 и group AUC считаются только внутри пользователя, поэтому у всех трех они одинаковые: 0.4025 и 0.7346\n(у сырого src_personal тот же порядок, поэтому те же 0.4025). ROC AUC считается по одному общему списку и сравнивает\nпары из разных пользователей. Сдвиг на константу переставляет пользователей относительно друг друга:\n0.7525, 0.7814 (+активность: у активных пользователей больше позитивов, сдвиг их поднимает), 0.5506 (uid % 7 - шум).\nROC AUC меняется, хотя выдача ни одного пользователя не изменилась.\nМодель выбираем по NDCG@10 внутри пользователя: пользователь видит свой список, важен верх (первые 10 позиций),\nпозитивов может быть несколько, а IDCG нормирует пользователей с разным числом позитивов. Group AUC полезен как\nвспомогательная проверка всего списка. Глобальный ROC AUC для выбора не годится: его можно поднять калибровкой между\nпользователями, не улучшив ни одной выдачи.\n",
+  "\nleak_check нашел item_pop_total и user_item_recency_days. item_pop_total считает дослушивания трека по всей таблице\nбез фильтра timestamp < cutoff, то есть включает целевой день: популярность трека в день таргета почти напрямую\nкодирует таргет. user_item_recency_days берет последнее прослушивание за все время и модуль |ts - cutoff|:\nесли пользователь слушал трек в целевой день, признак маленький (минуты-часы) именно потому, что таргет = 1.\nВременное разбиение этого не поймало, потому что оно разносит по времени строки выборки (cutoff и целевое окно\ntrain, valid, test), но признаки считаются по всей таблице событий, а в ней уже лежат события после cutoff.\nРазбиение контролирует, какие объекты попадают в выборку, а не какие данные доступны при расчете признака.\nМежду двумя строками \"с утечкой\" выборка одна и та же (тот же valid-пул и та же модель), меняется только доступность\nданных. \"Задним числом\" признаки посчитаны по dev_events, где valid-день уже есть: NDCG 0.7335, AUC 0.980.\n\"В момент прогноза\" признаки посчитаны только по событиям до cutoff: NDCG 0.2760, AUC 0.742. Это хуже честной модели\n(0.3962), потому что модель обучилась опираться на утекающие признаки, а при сервинге их распределение другое.\n",
+  "\nРежим \"app\": ответы за LLM давал Claude (Opus 5.5) в чате, 5 попыток, каждая видела журнал предыдущих.\n1) accepted, +0.0131: давность дослушивания трека пользователем, дослушивания за 1 день, доля пропусков трека за 30 дней,\n   дослушивания артиста за 7 дней, доля дослушиваний трека за неделю.\n2) accepted, +0.0201: журнал показал, что сигналы user_item работают, поэтому дальше лайки трека, дизлайки артиста,\n   доля пропусков артиста, средний played_ratio трека и формула log1p(src_personal) - log1p(user_listens_30d).\n3) accepted, +0.0047: короткие окна популярности трека и артиста, давность по артисту, доля пропусков пользователя,\n   дослушивания трека за 30 дней. Прирост уже в 3-4 раза меньше.\n4) no_gain, -0.0024: формулы поверх уже принятых признаков (тренд 1d/7d, фокус на артисте, интенсивность) и лайки артиста,\n   дизлайки трека. Модель уже видит эти исходные столбцы, а CatBoost сам строит такие взаимодействия.\n5) Под влиянием журнала формулы больше не предлагались, только новые агрегаты (доля пропусков трека, доля дослушиваний\n   артиста, давность пропуска, средний played_ratio по артисту): +0.0008, ниже порога 0.001, тоже no_gain.\nРевью в основном прогоне ничего не отклонило: все спецификации были в допустимом словаре. В демо-прогоне ответ \"не JSON\"\nдал parse_error. Ревью отсекло бы, например, mean_played_ratio для like, window_days=14 или True, имя с заглавными\nбуквами или формулу с __import__ (открытый пример).\nСлучайно могла пройти попытка 3: +0.0047 при оценке на одном valid-дне. Попытки 4 и 5 показывают, что добавление\nпризнаков сдвигает NDCG на +-0.002-0.003 без реального сигнала. Кроме того, признаки добавлялись пачками по 5,\nпоэтому вклад каждого не виден, а пять проверок на одном valid дают переобучение под valid. Попытки 1 и 2 (+0.013 и\n+0.020) заметно больше этого шума.\n",
+  "\nДа, в рамках офлайн-оценки. На test NDCG@10 вырос с 0.3929 до 0.4308: +0.0379, 95% CI парного bootstrap по\n623 пользователям с позитивами [0.0212; 0.0540], ноль в интервал не входит. ROC AUC с 0.8868 до 0.9040.\nПрирост на test близок к приросту на valid (с 0.3962 до 0.4341), то есть отбор по valid не переобучился сильно.\nСрезы: органика с 0.4713 до 0.5113 (+0.040), рекомендации с 0.0713 до 0.0929 (+0.022), но абсолютный уровень по\nрекомендациям в 5 раз ниже. Рекомендательные прослушивания - особый случай: их породила старая система. Пользователь\nдослушал трек, потому что ему его показали, а не только потому, что хотел. Это смещение экспозиции: такие треки часто\nновые для пользователя, история их плохо предсказывает, а признаки по истории частично учат модель повторять\nстарую систему, а не вкус пользователя.\nЧего этот результат не доказывает: эффекта онлайн (новый ранжировщик изменит то, что показывают, и петлю обратной\nсвязи), устойчивости на других днях (test - один день, CI учитывает только разброс по пользователям, а не по дням),\nпереноса на всех 10 000 пользователей (выборка 2 000, метрика только по 623 пользователям с позитивами в test-день)\nи роста бизнес-метрик. Recall кандидатов всего 0.188: мы улучшили только переранжирование внутри пула, а\nбольше 80% дослушанных треков в пул вообще не попали.\n"
+ ]
+}
