@@ -25,4 +25,5 @@ Lecture slides and contest solutions from a week-long course on AI analytics.
 | B — Experiments | 100 / 100 |
 | C — Honest recommendations | 97.9 / 100 |
 | D — Context for an AI analyst agent | 100 / 100 |
-| **Total** | **496.7 / 500** |
+| Quiz — 25 questions | 96 / 100 |
+| **Total** | **492.7 / 500** |
