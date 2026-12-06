@@ -22,7 +22,9 @@ Lecture slides, recordings and contest solutions from AI Analytics Week, a week-
 - **[Task C — Honest recommendations](./solutions/task-c-honest-recommendations/)**: ranking metrics, leak checks, an LLM feature-search agent and a paired bootstrap on Yambda-50M
 - **[Task D — Context for an AI analyst agent](./solutions/task-d-analyst-agent-context/)**: the agent's working context and its diagnosis of five order-drop signals
 
-## Contest results
+## Result
+
+Contest scores for the four tasks and the 25-question quiz.
 
 | Task | Score |
 |---|---:|
