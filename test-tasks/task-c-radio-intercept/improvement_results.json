@@ -1,0 +1,341 @@
+[
+  {
+    "seed": 42,
+    "model": "baseline",
+    "errors": 1
+  },
+  {
+    "seed": 42,
+    "model": "hist7",
+    "threshold": 0.5,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 42,
+    "model": "hist7",
+    "threshold": 0.8,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 42,
+    "model": "hist7",
+    "threshold": 0.95,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 42,
+    "model": "hist7",
+    "threshold": 0.99,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 42,
+    "model": "trees",
+    "threshold": 0.5,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 42,
+    "model": "trees",
+    "threshold": 0.8,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 42,
+    "model": "trees",
+    "threshold": 0.95,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 42,
+    "model": "trees",
+    "threshold": 0.99,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 42,
+    "model": "logistic",
+    "threshold": 0.5,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 42,
+    "model": "logistic",
+    "threshold": 0.8,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 42,
+    "model": "logistic",
+    "threshold": 0.95,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 42,
+    "model": "logistic",
+    "threshold": 0.99,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 123,
+    "model": "baseline",
+    "errors": 1
+  },
+  {
+    "seed": 123,
+    "model": "hist7",
+    "threshold": 0.5,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 123,
+    "model": "hist7",
+    "threshold": 0.8,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 123,
+    "model": "hist7",
+    "threshold": 0.95,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 123,
+    "model": "hist7",
+    "threshold": 0.99,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 123,
+    "model": "trees",
+    "threshold": 0.5,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 123,
+    "model": "trees",
+    "threshold": 0.8,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 123,
+    "model": "trees",
+    "threshold": 0.95,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 123,
+    "model": "trees",
+    "threshold": 0.99,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 123,
+    "model": "logistic",
+    "threshold": 0.5,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 123,
+    "model": "logistic",
+    "threshold": 0.8,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 123,
+    "model": "logistic",
+    "threshold": 0.95,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 123,
+    "model": "logistic",
+    "threshold": 0.99,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 2026,
+    "model": "baseline",
+    "errors": 1
+  },
+  {
+    "seed": 2026,
+    "model": "hist7",
+    "threshold": 0.5,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 2026,
+    "model": "hist7",
+    "threshold": 0.8,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 2026,
+    "model": "hist7",
+    "threshold": 0.95,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 2026,
+    "model": "hist7",
+    "threshold": 0.99,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 2026,
+    "model": "trees",
+    "threshold": 0.5,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 2026,
+    "model": "trees",
+    "threshold": 0.8,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 2026,
+    "model": "trees",
+    "threshold": 0.95,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 2026,
+    "model": "trees",
+    "threshold": 0.99,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 2026,
+    "model": "logistic",
+    "threshold": 0.5,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 2026,
+    "model": "logistic",
+    "threshold": 0.8,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 2026,
+    "model": "logistic",
+    "threshold": 0.95,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  },
+  {
+    "seed": 2026,
+    "model": "logistic",
+    "threshold": 0.99,
+    "errors": 1,
+    "corrected": 0,
+    "new_errors": 0,
+    "changed": []
+  }
+]

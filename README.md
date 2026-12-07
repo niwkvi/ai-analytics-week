@@ -22,6 +22,12 @@ Lecture slides, recordings and contest solutions from AI Analytics Week, a week-
 - **[Task C — Honest recommendations](./solutions/task-c-honest-recommendations/)**: ranking metrics, leak checks, an LLM feature-search agent and a paired bootstrap on Yambda-50M
 - **[Task D — Context for an AI analyst agent](./solutions/task-d-analyst-agent-context/)**: the agent's working context and its diagnosis of five order-drop signals
 
+## Test tasks
+
+- **[Task B — Legacy](./test-tasks/task-b-legacy/)**: a CatBoost model with time-based validation and a cold-start check; the raw `train.csv` and `test.csv` are not included
+- **[Task C — Radio intercept](./test-tasks/task-c-radio-intercept/)**: identifying the transmitting station from letter run lengths with a maximum-likelihood model, 99.98% accuracy in 5-fold validation
+- **[Task D — Two checkouts](./test-tasks/task-d-two-checkouts/)**: simulating two checkout queues on one doubly linked list in O(n), in C and Python
+
 ## Result
 
 Contest scores for the four tasks and the 25-question quiz.

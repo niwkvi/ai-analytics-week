@@ -1,0 +1,7 @@
+Fold 1: 900/901
+Fold 2: 901/901
+Fold 3: 900/900
+Fold 4: 899/899
+Fold 5: 899/899
+OOF accuracy: 0.9997777777777778
+{"rows": 3500, "columns": ["string", "source"], "predicted_classes": {"0": 1173, "2": 1152, "1": 1175}, "invariance_checks": 8000, "sha256": "bb084f16730324a257f4ef025b191ef3b32fe58d69da8de4dded135e08d40e64"}

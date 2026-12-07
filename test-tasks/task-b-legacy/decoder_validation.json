@@ -1,0 +1,38 @@
+[
+  {
+    "rows": 50342,
+    "constraints": 94073,
+    "nonzeros": 2280828,
+    "max_integrality_error": 1.5987211554602254e-14,
+    "solved": 47811,
+    "solved_positive": 1065,
+    "unresolved": 2531,
+    "day": 120,
+    "solved_accuracy": 1.0,
+    "baseline_auc": 0.7326975828720098,
+    "decoded_auc": 0.9984931709642264,
+    "block_auc": [
+      0.9999976416889029,
+      0.9999904445739051,
+      0.9884931441448939
+    ]
+  },
+  {
+    "rows": 25519,
+    "constraints": 44627,
+    "nonzeros": 751566,
+    "max_integrality_error": 1.5987211554602254e-14,
+    "solved": 23030,
+    "solved_positive": 483,
+    "unresolved": 2489,
+    "day": 150,
+    "solved_accuracy": 1.0,
+    "baseline_auc": 0.7304821836546556,
+    "decoded_auc": 0.994635864180472,
+    "block_auc": [
+      0.9999828255418541,
+      0.999850150290444,
+      0.9617060460547855
+    ]
+  }
+]

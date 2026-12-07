@@ -1,0 +1,13 @@
+{
+  "rows": 63270,
+  "constraints": 118903,
+  "nonzeros": 3318753,
+  "max_integrality_error": 1.8207657603852567e-14,
+  "solved": 60062,
+  "solved_positive": 1357,
+  "unresolved": 3208,
+  "cold_rows": 10105,
+  "cold_solved": 9539,
+  "file": "submission_v2.csv",
+  "sha256": "6d4dc314ef147a32f4973fcd9d8dd2051e2bed2a78b20ef4e0a1c75955b285e8"
+}

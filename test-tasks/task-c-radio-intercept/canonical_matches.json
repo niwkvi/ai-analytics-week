@@ -1,0 +1,23 @@
+[
+  {
+    "test_index": 1216,
+    "string": "BBBBBBBBFCBBBBBBBBCCCCCCCCCC",
+    "labels": [
+      2
+    ]
+  },
+  {
+    "test_index": 1500,
+    "string": "CCCCCCAAAAAAAAAACEEEEEEEEEFD",
+    "labels": [
+      2
+    ]
+  },
+  {
+    "test_index": 2303,
+    "string": "AAAAAAAAAFFFFFFFDCDDDDDDDDDD",
+    "labels": [
+      2
+    ]
+  }
+]

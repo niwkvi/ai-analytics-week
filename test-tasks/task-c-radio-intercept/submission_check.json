@@ -1,0 +1,14 @@
+{
+  "rows": 3500,
+  "columns": [
+    "string",
+    "source"
+  ],
+  "predicted_classes": {
+    "0": 1173,
+    "2": 1152,
+    "1": 1175
+  },
+  "invariance_checks": 8000,
+  "sha256": "bb084f16730324a257f4ef025b191ef3b32fe58d69da8de4dded135e08d40e64"
+}

@@ -1,0 +1,6 @@
+{
+  "promoted": false,
+  "reason": "No structural specialist improved the baseline on all three repeated splits.",
+  "feature_invariance_checks": 8000,
+  "accepted_submission_preserved": true
+}

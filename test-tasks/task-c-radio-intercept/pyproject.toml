@@ -1,0 +1,15 @@
+[project]
+name = "radio-interception"
+version = "0.1.0"
+description = "Permutation- and reversal-invariant radio signal classification"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.uv]
+package = false
+
+[dependency-groups]
+analysis = [
+    "numpy==2.4.6",
+    "scikit-learn==1.9.1",
+]

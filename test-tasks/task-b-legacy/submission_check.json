@@ -1,0 +1,11 @@
+{
+  "file": "submission_final.csv",
+  "rows": 63270,
+  "sha256": "14cf030bb5d9331d16fcd056aaf453191899374a71ae5432d35d05c121e7197b",
+  "prediction_min": 0.005717063728335322,
+  "prediction_max": 0.5629396747334253,
+  "weights": {
+    "hist_base": 0.5,
+    "cat_numeric_4": 0.5
+  }
+}

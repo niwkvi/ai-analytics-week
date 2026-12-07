@@ -229,4 +229,10 @@ pyrightconfig.json
 
 # Local only
 .contest/
-test_tasks/
+test-tasks/task-b-legacy/train.csv
+test-tasks/task-b-legacy/test.csv
+test-tasks/**/*.npz
+test-tasks/**/*.npy
+test-tasks/**/import_profile.log
+catboost_info/
+.uv-cache/
