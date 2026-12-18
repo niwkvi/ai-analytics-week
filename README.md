@@ -40,3 +40,7 @@ Contest scores for the four tasks and the 25-question quiz.
 | D — Context for an AI analyst agent | 100 / 100 |
 | Quiz — 25 questions | 96 / 100 |
 | **Total** | **492.7 / 500** |
+
+## Author
+
+- Natalya Inichkina
